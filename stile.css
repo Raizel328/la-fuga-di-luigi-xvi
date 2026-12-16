@@ -1,0 +1,263 @@
+:root{--damask:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%2264%22%20height%3D%2264%22%20viewBox%3D%220%200%2064%2064%22%3E%3Cg%20fill%3D%22%23c9a24a%22%20opacity%3D%22.13%22%3E%3Cpath%20d%3D%22M32%2010c-5%206-5%2012%200%2017%205-5%205-11%200-17zM32%2027c-6-4-12-3-15%201%204%204%2010%204%2015-1zm0%200c6-4%2012-3%2015%201-4%204-10%204-15-1zM29%2027h6v12h-6zM24%2039h16v3H24z%22/%3E%3C/g%3E%3C/svg%3E");--corners:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%2246%22%20height%3D%2246%22%20viewBox%3D%220%200%2046%2046%22%3E%3Cg%20transform%3D%22rotate%280%2023%2023%29%22%20fill%3D%22none%22%20stroke%3D%22%23a37b2c%22%20stroke-width%3D%221.6%22%3E%3Cpath%20d%3D%22M4%2042V12Q4%204%2012%204h30%22/%3E%3Cpath%20d%3D%22M9%2042V16q0-7%207-7h26%22/%3E%3Cpath%20d%3D%22M14%2022q0-8%208-8%22/%3E%3Ccircle%20cx%3D%2214%22%20cy%3D%2214%22%20r%3D%222.5%22%20fill%3D%22%23a37b2c%22/%3E%3C/g%3E%3C/svg%3E") top left/46px no-repeat,url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%2246%22%20height%3D%2246%22%20viewBox%3D%220%200%2046%2046%22%3E%3Cg%20transform%3D%22rotate%2890%2023%2023%29%22%20fill%3D%22none%22%20stroke%3D%22%23a37b2c%22%20stroke-width%3D%221.6%22%3E%3Cpath%20d%3D%22M4%2042V12Q4%204%2012%204h30%22/%3E%3Cpath%20d%3D%22M9%2042V16q0-7%207-7h26%22/%3E%3Cpath%20d%3D%22M14%2022q0-8%208-8%22/%3E%3Ccircle%20cx%3D%2214%22%20cy%3D%2214%22%20r%3D%222.5%22%20fill%3D%22%23a37b2c%22/%3E%3C/g%3E%3C/svg%3E") top right/46px no-repeat,url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%2246%22%20height%3D%2246%22%20viewBox%3D%220%200%2046%2046%22%3E%3Cg%20transform%3D%22rotate%28270%2023%2023%29%22%20fill%3D%22none%22%20stroke%3D%22%23a37b2c%22%20stroke-width%3D%221.6%22%3E%3Cpath%20d%3D%22M4%2042V12Q4%204%2012%204h30%22/%3E%3Cpath%20d%3D%22M9%2042V16q0-7%207-7h26%22/%3E%3Cpath%20d%3D%22M14%2022q0-8%208-8%22/%3E%3Ccircle%20cx%3D%2214%22%20cy%3D%2214%22%20r%3D%222.5%22%20fill%3D%22%23a37b2c%22/%3E%3C/g%3E%3C/svg%3E") bottom left/46px no-repeat,url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%2246%22%20height%3D%2246%22%20viewBox%3D%220%200%2046%2046%22%3E%3Cg%20transform%3D%22rotate%28180%2023%2023%29%22%20fill%3D%22none%22%20stroke%3D%22%23a37b2c%22%20stroke-width%3D%221.6%22%3E%3Cpath%20d%3D%22M4%2042V12Q4%204%2012%204h30%22/%3E%3Cpath%20d%3D%22M9%2042V16q0-7%207-7h26%22/%3E%3Cpath%20d%3D%22M14%2022q0-8%208-8%22/%3E%3Ccircle%20cx%3D%2214%22%20cy%3D%2214%22%20r%3D%222.5%22%20fill%3D%22%23a37b2c%22/%3E%3C/g%3E%3C/svg%3E") bottom right/46px no-repeat;--corners-s:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%2246%22%20height%3D%2246%22%20viewBox%3D%220%200%2046%2046%22%3E%3Cg%20transform%3D%22rotate%280%2023%2023%29%22%20fill%3D%22none%22%20stroke%3D%22%23a37b2c%22%20stroke-width%3D%221.6%22%3E%3Cpath%20d%3D%22M4%2042V12Q4%204%2012%204h30%22/%3E%3Cpath%20d%3D%22M9%2042V16q0-7%207-7h26%22/%3E%3Cpath%20d%3D%22M14%2022q0-8%208-8%22/%3E%3Ccircle%20cx%3D%2214%22%20cy%3D%2214%22%20r%3D%222.5%22%20fill%3D%22%23a37b2c%22/%3E%3C/g%3E%3C/svg%3E") top left/30px no-repeat,url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%2246%22%20height%3D%2246%22%20viewBox%3D%220%200%2046%2046%22%3E%3Cg%20transform%3D%22rotate%2890%2023%2023%29%22%20fill%3D%22none%22%20stroke%3D%22%23a37b2c%22%20stroke-width%3D%221.6%22%3E%3Cpath%20d%3D%22M4%2042V12Q4%204%2012%204h30%22/%3E%3Cpath%20d%3D%22M9%2042V16q0-7%207-7h26%22/%3E%3Cpath%20d%3D%22M14%2022q0-8%208-8%22/%3E%3Ccircle%20cx%3D%2214%22%20cy%3D%2214%22%20r%3D%222.5%22%20fill%3D%22%23a37b2c%22/%3E%3C/g%3E%3C/svg%3E") top right/30px no-repeat,url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%2246%22%20height%3D%2246%22%20viewBox%3D%220%200%2046%2046%22%3E%3Cg%20transform%3D%22rotate%28270%2023%2023%29%22%20fill%3D%22none%22%20stroke%3D%22%23a37b2c%22%20stroke-width%3D%221.6%22%3E%3Cpath%20d%3D%22M4%2042V12Q4%204%2012%204h30%22/%3E%3Cpath%20d%3D%22M9%2042V16q0-7%207-7h26%22/%3E%3Cpath%20d%3D%22M14%2022q0-8%208-8%22/%3E%3Ccircle%20cx%3D%2214%22%20cy%3D%2214%22%20r%3D%222.5%22%20fill%3D%22%23a37b2c%22/%3E%3C/g%3E%3C/svg%3E") bottom left/30px no-repeat,url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%2246%22%20height%3D%2246%22%20viewBox%3D%220%200%2046%2046%22%3E%3Cg%20transform%3D%22rotate%28180%2023%2023%29%22%20fill%3D%22none%22%20stroke%3D%22%23a37b2c%22%20stroke-width%3D%221.6%22%3E%3Cpath%20d%3D%22M4%2042V12Q4%204%2012%204h30%22/%3E%3Cpath%20d%3D%22M9%2042V16q0-7%207-7h26%22/%3E%3Cpath%20d%3D%22M14%2022q0-8%208-8%22/%3E%3Ccircle%20cx%3D%2214%22%20cy%3D%2214%22%20r%3D%222.5%22%20fill%3D%22%23a37b2c%22/%3E%3C/g%3E%3C/svg%3E") bottom right/30px no-repeat}
+/* VOICE: atlante settecentesco, solenne e narrativo
+   IDEA: un atlante a stampa del 1791 che diventa gioco: pergamena, cornici dorate, ceralacca
+   PICTURE: gallerie di luoghi in cornici ad arco, ritratti in ovali dorati, scene a tutto schermo
+   COLOUR and TYPE: blu reale damascato, pergamena, inchiostro seppia, bordeaux, oro; IM Fell English + Cormorant Garamond
+   LAYOUT: palco fisso 1440x900 scalato; tre colonne + barra delle storie; il gioco si apre sopra il palco */
+:root{color-scheme:light;--ink:#2b1d10;--mut:#6b5640;--red:#8a1c24;--gold:#a37b2c;--parch:#efe2c2;--pan:#f4ead2;--line:#b89a62;--blue:#0f1a36}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;height:100%;background:var(--blue);color:var(--ink);font:16px/1.45 'Cormorant Garamond',Georgia,serif;overflow-x:hidden}
+button{font:inherit;color:inherit;cursor:pointer;background:none;border:0;padding:0}
+button:focus-visible{outline:2px solid #d9b45a;outline-offset:2px}
+button[disabled]{cursor:not-allowed}
+.fell{font-family:'IM Fell English SC','IM Fell English',Georgia,serif;font-weight:400}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+#wrap{position:relative;overflow:hidden;margin:0 auto}
+#stage{position:absolute;left:0;top:0;width:1440px;height:900px;transform-origin:0 0;padding:14px 22px 16px;display:flex;flex-direction:column;gap:10px;
+ background:var(--damask),radial-gradient(120% 90% at 50% 0%,#22356a,#0f1a36 70%);background-size:64px 64px,auto}
+.top{display:flex;align-items:center;justify-content:space-between;height:44px;color:#f1dfae}
+.top h1{margin:0;font:400 34px/1 'IM Fell English SC',serif;display:flex;align-items:center;gap:12px;text-shadow:0 2px 0 #0008}
+.top h1 span{color:#c9b27a}
+.top .r{display:flex;align-items:center;gap:16px;font:italic 500 19px 'Cormorant Garamond',serif;color:#e2cf9c}
+.ib{width:44px;height:44px;display:grid;place-items:center;border-radius:50%;color:inherit}
+.ib:hover{background:#a37b2c22}
+.found{font:500 15px 'Cormorant Garamond',serif;border:1px solid #a37b2c;border-radius:20px;padding:4px 12px;color:#f1dfae}
+
+.frame{flex:1;display:flex;flex-direction:column;padding:0 22px;border:3px double var(--gold);border-radius:4px;background:var(--corners),var(--parch);
+ box-shadow:0 0 0 6px var(--blue),0 0 0 8px var(--gold),0 24px 60px #000c}
+.sub{display:flex;align-items:center;gap:12px;height:46px;border-bottom:1px solid var(--line);font:400 19px 'IM Fell English SC',serif}
+.sub .sp{flex:1}
+.panels{display:grid;grid-template-columns:330px minmax(0,1fr) 410px;flex:1 1 556px;min-height:556px;margin-top:10px}
+.pan{position:relative;overflow:hidden;background:linear-gradient(#f7eed8,#f0e3c3);border:1px solid var(--line);box-shadow:inset 0 0 0 4px #f7eed8,inset 0 0 0 5px #c9ab70}
+.pan+.pan{border-left:0}
+.ph{margin:0;font:400 23px 'IM Fell English SC',serif}
+.ps{margin:2px 0 0;color:var(--mut);font-style:italic;font-size:14.5px}
+.lv{display:grid;grid-template-columns:330px minmax(0,1fr) 410px;height:34px;align-items:center;white-space:nowrap;font:400 18px 'IM Fell English SC',serif;color:#5a4428}
+.lv span{padding-left:24px}.lv span::before{content:'❦ ';color:var(--gold)}
+
+/* Livello 1 */
+#p1{padding:14px 16px 12px;display:flex;flex-direction:column}
+#map{position:relative;height:370px;margin-top:4px}
+#map>svg{position:absolute;inset:0;width:100%;height:100%}
+.gb{position:absolute;top:78px;z-index:2;width:36px;height:44px;border-radius:50%;background:#f7eed8e0;border:1px solid var(--gold);color:var(--red);font:400 28px/1 'IM Fell English SC',serif;box-shadow:0 2px 6px #2b1d1044}
+.kb{transform-box:fill-box;transform-origin:center;animation:kb 6s ease-out forwards,fi .6s ease}
+@keyframes kb{from{transform:scale(1)}to{transform:scale(1.08)}}@keyframes fi{from{opacity:0}to{opacity:1}}
+.dash{stroke-dashoffset:0;animation:dsh 1.6s linear infinite}@keyframes dsh{to{stroke-dashoffset:-18}}
+#tinfo{font-size:15px;line-height:1.35;min-height:58px;padding-top:4px}
+.chips{display:flex;gap:5px;justify-content:center;margin-top:4px}
+.chip{min-width:38px;height:36px;border:1px solid #a88c58;border-radius:5px;background:#f7eed8;font:400 17px 'IM Fell English SC',serif}
+.chip[aria-pressed=true]{background:var(--red);color:#f7eed8;border-color:var(--red)}
+.chip.ar{min-width:32px;color:var(--mut)}
+
+/* Livello 2 */
+#p2{padding:14px 18px}
+#grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:9px;margin-top:10px}
+.pc{position:relative;display:flex;flex-direction:column;align-items:center;background:#f7eed8;border:1px solid #c9ab70;border-radius:3px;padding:6px 4px 6px;transition:transform .2s}
+.pc:hover{border-color:var(--gold);transform:translateY(-2px)}
+.pc[aria-pressed=true]{border:2px solid var(--gold);box-shadow:0 0 14px #a37b2c66}
+.pc.dim{cursor:pointer}
+.pc .you{position:absolute;top:4px;right:4px;background:var(--red);color:#f7eed8;font:400 11.5px 'IM Fell English SC',serif;padding:1px 6px;border-radius:3px;z-index:1}
+.np{font-style:italic;color:var(--mut);margin:2px 0 4px!important;padding:6px 10px;border:1px dashed #b89a62;border-radius:3px;background:#fbf5e6}
+.play{margin:2px 0 6px;display:flex}.play .cb{width:100%;text-align:center}
+.pc .im{position:relative;width:106px;max-width:100%;height:86px;border-radius:50%/50%;border:3px solid var(--gold);box-shadow:0 0 0 1px #6b4a14,0 3px 8px #6b4a1455;overflow:hidden;background:#2b1d10}
+.pc img{width:100%;height:100%;object-fit:cover;object-position:50% 28%;display:block}
+.pc .nm2{font:400 14.5px/1.12 'IM Fell English SC',serif;text-align:center;margin-top:5px;min-height:33px}
+.pc.dim img{filter:sepia(1) grayscale(.55) brightness(.8)}
+.pc.dim .nm2{color:#8c7a64}
+.pc .lk{position:absolute;left:0;right:0;top:40%;background:#2b1d10b0;color:#f1dfae;font:400 11.5px 'IM Fell English SC',serif;text-align:center;padding:1px 0}
+.pc.act{animation:pop .5s ease}.pc.act img{animation:zoom 2.6s ease forwards}
+@keyframes pop{0%{transform:scale(1)}40%{transform:scale(1.12) rotate(-2deg);box-shadow:0 0 34px #8a1c24aa}100%{transform:scale(1)}}
+@keyframes zoom{0%{transform:scale(1);filter:brightness(2.2)}12%{filter:brightness(1)}100%{transform:scale(1.28)}}
+#bub{position:absolute;z-index:5;width:270px;background:#fbf5e6;border:2px solid var(--ink);border-radius:6px;padding:9px 14px;box-shadow:3px 3px 0 var(--gold);font:italic 600 18px/1.25 'Cormorant Garamond',serif;opacity:0;transform:scale(.6);transition:.25s;pointer-events:none}
+#bub.on{opacity:1;transform:none}
+#bub .who{display:block;font:400 13px 'IM Fell English SC',serif;font-style:normal;color:var(--red)}
+.cap2{position:absolute;left:18px;right:18px;bottom:10px;color:var(--mut);font-style:italic;font-size:14px;display:flex;justify-content:space-between}
+
+/* Livello 3 */
+#p3{padding:14px 18px 12px 22px;display:flex;flex-direction:column}
+#text{flex:1;overflow-y:auto;margin-top:8px;padding-right:8px;font:500 18px/1.42 'Cormorant Garamond',serif}
+#text p{margin:0 0 10px}
+#text p:first-child::first-letter{float:left;font:400 48px/.9 'IM Fell English SC',serif;color:var(--red);padding:4px 6px 0 0;text-shadow:1px 1px 0 #d9b45a}
+.nm{font:italic inherit;color:var(--red);border-bottom:1px solid var(--red)}
+.nm:hover{background:#8a1c2414}
+.meta{border-top:1px solid var(--line);padding-top:8px;font-size:15px;display:grid;grid-template-columns:120px 1fr;gap:2px 8px}
+.meta dt{color:var(--mut)}.meta dd{margin:0}
+#card{position:absolute;inset:0;padding:14px 18px 14px 22px;display:flex;flex-direction:column;background:linear-gradient(#f7eed8,#efe2c2);box-shadow:inset 0 0 0 4px #f7eed8,inset 0 0 0 5px #c9ab70;transform:translateX(102%);transition:transform .3s;visibility:hidden}
+#card.on{transform:none;visibility:visible}
+#card .hd{display:flex;justify-content:space-between;align-items:center;font:400 20px 'IM Fell English SC',serif;color:var(--red)}
+#card .bd{display:flex;gap:14px;margin-top:4px;align-items:center}
+#card .por{width:170px;height:114px;flex:none;border-radius:50%/50%;overflow:hidden;border:3px solid var(--gold);box-shadow:0 0 0 1px #6b4a14}
+#card .por img{width:100%;height:100%;object-fit:cover;object-position:50% 28%}
+#card h3{margin:0;font:400 26px/1.05 'IM Fell English SC',serif}
+#card .rl{color:var(--mut);font-size:15px}
+#card .ty{display:inline-block;border:1px solid #a88c58;border-radius:3px;padding:0 6px;margin-top:4px;font-size:14px;color:var(--mut)}
+#cBody{flex:1;overflow-y:auto;margin-top:8px;padding-right:8px;font-size:16px;line-height:1.45}
+#cBody h4{margin:10px 0 1px;font:400 16px 'IM Fell English SC',serif;color:var(--red)}
+#cBody p{margin:0}
+#cBody .cx button{display:block;color:var(--red);font:italic 600 16px 'Cormorant Garamond',serif;text-decoration:underline;min-height:30px;text-align:left}
+
+/* Barra delle storie */
+.lab{display:flex;justify-content:space-between;align-items:baseline;color:#c9b27a;font-style:italic;font-size:14.5px;margin-bottom:-4px}
+.lab b{font:400 20px 'IM Fell English SC',serif;color:#f1dfae;font-style:normal}
+.choose{display:flex;gap:12px;height:124px}
+.sc{flex:1;text-align:left;border:1px solid var(--gold);border-radius:3px;padding:12px 18px;display:flex;flex-direction:column;gap:5px;justify-content:center;background:var(--corners-s),#efe2c2;transition:.2s}
+.sc:hover{border-color:#f1dfae}
+.sc[aria-pressed=true]{border:2px solid var(--red);background:var(--corners-s),#f7eed8;box-shadow:0 0 0 3px #f1dfae55,0 0 24px #000a}
+.sc .k{display:flex;align-items:center;gap:12px}
+.sc .n{font:400 32px 'IM Fell English SC',serif;color:var(--red);width:40px}
+.sc .g{display:block;color:var(--mut);font-style:italic;font-size:14px}
+.sc .t{display:block;font:400 23px/1.05 'IM Fell English SC',serif}
+.sc .h{font-size:15.5px;line-height:1.3;color:#4a3720}
+.go{width:220px;flex:none;border-radius:50%/46%;background:radial-gradient(circle at 40% 35%,#b5333a,#7a1018 70%,#5a0a10);box-shadow:inset 0 0 0 6px #6a0e15,inset 0 0 0 8px #c4545b55,0 6px 18px #000a;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;color:#f1dfae;transition:transform .15s}
+.go:hover{transform:scale(1.04) rotate(-2deg)}
+.go .a{font:400 34px 'IM Fell English SC',serif}
+.go .b{font-style:italic;font-size:14.5px;opacity:.9}
+
+/* ============ IL GIOCO ============ */
+#game{position:absolute;inset:0;z-index:20;background:#0b0f1e;display:none;overflow:hidden;color:var(--ink)}
+#game.on{display:block}
+#scene{position:absolute;left:0;top:0;bottom:0;right:var(--side,380px);overflow:hidden}
+#gbg{position:absolute;inset:0}
+#gbg .ly{position:absolute;inset:0;background-size:cover;background-position:center;opacity:0;transition:opacity .9s;animation:kbg 18s ease-out forwards}
+#gbg .ly.on{opacity:1}
+#gbg .ly>svg{width:100%;height:100%;display:block}
+#gbg .ly.engr::after{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 50% 45%,transparent 50%,#3a2814aa 100%);mix-blend-mode:multiply}
+@keyframes kbg{from{transform:scale(1)}to{transform:scale(1.06)}}
+#gbg::after{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 50% 40%,transparent 55%,#0007 100%),linear-gradient(transparent 50%,#000b);pointer-events:none}
+#hud{position:absolute;left:0;right:0;top:0;height:64px;display:flex;align-items:center;gap:14px;padding:0 22px;background:linear-gradient(#0f1a36ee,#0f1a3600);color:#f1dfae;z-index:3}
+#hud .tt{font:400 26px 'IM Fell English SC',serif;text-shadow:0 2px 0 #000}
+#hud .dt{font-style:italic;font-size:17px;color:#e2cf9c}
+#hud .sp{flex:1}
+.pill{border:1px solid #a37b2c;background:#0f1a36cc;border-radius:20px;padding:4px 14px;font-size:17px;white-space:nowrap}
+.pill b{font-weight:700}
+#timer.warn{border-color:#e0a04a;color:#ffd38a}#timer.bad{border-color:#e05a4a;color:#ffb3a6;animation:pulse 1s infinite}
+@keyframes pulse{50%{opacity:.6}}
+.xbtn{border:1px solid #a37b2c;border-radius:20px;padding:6px 14px;color:#f1dfae;background:#0f1a36cc;font-size:16px}
+.xbtn:hover{background:#2a3566}
+/* personaggio grande a sinistra */
+#fig{position:absolute;left:22px;bottom:26px;width:470px;z-index:4;display:none;pointer-events:none}
+#fig.on{display:block;animation:slin .45s ease}
+@keyframes slin{from{transform:translateX(-40px);opacity:0}}
+#fig .fr{height:400px;border-radius:235px 235px 6px 6px;overflow:hidden;border:4px solid var(--gold);box-shadow:0 0 0 2px #6b4a14,0 0 0 8px #0f1a36aa,0 20px 50px #000d;background:#2b1d10}
+#fig img{width:100%;height:100%;object-fit:cover;object-position:50% 22%;display:block}
+#fig .nmp{position:relative;margin:-22px auto 0;width:max-content;max-width:90%;padding:6px 22px;background:var(--corners-s),linear-gradient(#f9f1dc,#efe2c2);border:2px solid var(--gold);font:400 22px 'IM Fell English SC',serif;box-shadow:0 6px 16px #000a}
+/* scatola del dialogo */
+#box{position:absolute;left:512px;right:22px;bottom:26px;z-index:4;display:none}
+#box.solo{left:22px}
+#box.on{display:block;animation:up .35s ease}
+@keyframes up{from{transform:translateY(20px);opacity:0}}
+#box .scroll{background:var(--corners-s),linear-gradient(#f9f1dc,#efe2c2);border:2px solid var(--gold);border-radius:3px;box-shadow:0 0 0 4px #0f1a36aa,0 18px 40px #000c;padding:18px 24px 16px;min-height:170px}
+#box .txt{font:500 22px/1.42 'Cormorant Garamond',serif;white-space:pre-line}
+#box .txt i,#box .txt em{color:var(--red)}
+#box .txt.nar{font-style:italic}
+#box .ch{display:flex;flex-direction:column;align-items:stretch;gap:8px;margin-top:14px}
+#box.solo .ch{flex-direction:row;flex-wrap:wrap}
+#box .ch.one{align-items:flex-end}
+#box.solo .ch.one{justify-content:flex-end}
+.cb{border:1px solid var(--gold);background:#fbf5e6;border-radius:3px;padding:9px 16px;font:600 18px/1.25 'Cormorant Garamond',serif;text-align:left;min-height:44px;transition:.15s}
+.cb:hover{background:#fff;border-color:var(--red);color:var(--red)}
+.cb.main{background:var(--red);color:#f7eed8;border-color:var(--red);padding:9px 22px}
+.cb.main:hover{background:#a3242d;color:#fff}
+.cb .k{font-style:italic;font-weight:500;color:var(--mut)}
+/* pannello destro: la mappa passo passo */
+#side{position:absolute;right:0;top:0;bottom:0;width:var(--side,380px);padding:16px 20px 14px;display:flex;flex-direction:column;background:var(--corners),linear-gradient(#f7eed8,#efe2c2);border-left:3px double var(--gold);box-shadow:-10px 0 30px #0008;z-index:6}
+#side .sh{margin:0;font:400 31px 'IM Fell English SC',serif}
+#side .sd{margin:0;font-style:italic;color:var(--mut);font-size:18px;min-height:22px}
+#smap{margin-top:8px;border:2px solid var(--gold);background:#efe3c4;box-shadow:inset 0 0 24px #b8955a66}
+#smap svg{display:block;width:100%;height:auto}
+.here{animation:here 1.6s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes here{50%{transform:scale(1.6);opacity:.4}}
+#side .sh4{margin:14px 0 6px;font:400 23px 'IM Fell English SC',serif;color:var(--red)}
+#steps{margin:0;padding:0;list-style:none;flex:1;overflow:hidden;display:flex;flex-direction:column;gap:4px;font-size:19px;line-height:1.25}
+#steps li{display:flex;gap:8px;align-items:baseline;color:#6b5640}
+#steps li b{font-weight:700;color:var(--ink)}
+#steps li i{margin-left:auto;font-size:16px;white-space:nowrap;padding-left:6px}
+#steps li.now{color:var(--red)}#steps li.now b{color:var(--red)}
+#steps li::before{content:'✓';width:16px;flex:none;color:#2e6b3a}
+#steps li.now::before{content:'●';color:var(--red)}
+#inv{display:none;flex-direction:column;gap:4px;margin-top:8px}
+#inv.on{display:flex}
+#inv .h{font:400 18px 'IM Fell English SC',serif;color:var(--red)}
+.it{display:flex;align-items:center;gap:8px;background:#fbf5e6;border:1px solid #c9ab70;border-radius:3px;padding:3px 8px;font-size:15.5px}
+.it i{font-style:normal;width:20px;height:20px;display:grid;place-items:center;border-radius:50%;border:1px solid #a88c58;font-size:12px}
+.it.ok i{background:#2e6b3a;color:#fff;border-color:#2e6b3a}
+.it .req{color:var(--red);font-size:12.5px;margin-left:auto}
+#spts{margin-top:8px;padding-top:6px;border-top:1px solid var(--line);font-size:17px;min-height:26px}
+#spts b{color:var(--red)}
+/* cartello / carta del titolo */
+#card2{position:absolute;inset:0;z-index:6;display:none;place-items:center;background:radial-gradient(#0f1a36cc,#05070fee)}
+#card2.on{display:grid;animation:fi .8s}
+#card2 .c{width:700px;text-align:center;padding:40px 50px;background:var(--corners),linear-gradient(#f9f1dc,#efe2c2);border:3px double var(--gold);box-shadow:0 0 0 6px #0f1a36,0 0 0 8px var(--gold),0 30px 80px #000}
+#card2 .k{font:400 20px 'IM Fell English SC',serif;color:var(--red);letter-spacing:1px}
+#card2 h2{margin:6px 0 4px;font:400 50px/1.05 'IM Fell English SC',serif}
+#card2 .d{font-style:italic;font-size:21px;color:var(--mut)}
+#card2 .x{font-size:19px;margin-top:16px;line-height:1.45}
+#card2 .orn{color:var(--gold);font-size:26px;margin:10px 0}
+#card2 .bt{display:flex;gap:12px;justify-content:flex-end;margin-top:22px;flex-wrap:wrap}
+#card2.end .c{width:860px}
+#card2.bad .k{color:#7a1018}#card2.good .k{color:#2e6b3a}
+#card2 .ep{margin-top:14px;padding-top:12px;border-top:1px solid var(--line);font-size:17px;color:#4a3720;font-style:italic}
+/* stanze e punti caldi */
+#rooms{position:absolute;left:22px;top:72px;z-index:3;display:none;flex-direction:column;gap:6px;width:230px}
+#rooms.on{display:flex}
+#rooms .h{color:#f1dfae;font:400 18px 'IM Fell English SC',serif;text-shadow:0 2px 0 #000}
+.rb{display:flex;align-items:center;gap:8px;text-align:left;background:#f4ead2ee;border:1px solid var(--gold);border-radius:4px;padding:7px 10px;font-size:16.5px;min-height:40px}
+.rb:hover{background:#fff}
+.rb[aria-current=true]{background:var(--red);color:#f7eed8;border-color:var(--red)}
+.rb.ppl{background:#e8ddc4ee}
+.rb small{margin-left:auto;font-style:italic;color:inherit;opacity:.75}
+.exit{margin-top:8px;background:#2e6b3a;color:#fff;border-color:#2e6b3a}
+.exit[disabled]{background:#6b6458;border-color:#6b6458;opacity:.8}
+#hot{position:absolute;inset:0;z-index:2;pointer-events:none}
+.hs{position:absolute;pointer-events:auto;transform:translate(-50%,-50%);display:flex;flex-direction:column;align-items:center;gap:4px;color:#fff;font:600 17px 'Cormorant Garamond',serif;text-shadow:0 1px 4px #000,0 0 2px #000}
+.hs .o{width:46px;height:46px;border-radius:50%;border:2px solid #f1dfae;background:radial-gradient(#ffe7a855,#ffe7a811 70%);box-shadow:0 0 0 0 #ffe7a8aa;animation:glint 2.2s infinite}
+.hs:hover .o{background:radial-gradient(#ffe7a8aa,#ffe7a833 70%)}
+.hs.done{opacity:.45}.hs.done .o{animation:none}
+@keyframes glint{0%{box-shadow:0 0 0 0 #ffe7a8aa}70%{box-shadow:0 0 0 18px #ffe7a800}100%{box-shadow:0 0 0 0 #ffe7a800}}
+/* rompicapo */
+#pz{position:absolute;inset:0;z-index:5;display:none;place-items:center;background:#05070fb0}
+#pz.on{display:grid;animation:fi .3s}
+#pz .c{width:900px;max-height:820px;overflow:auto;padding:24px 30px;background:var(--corners),linear-gradient(#f9f1dc,#efe2c2);border:3px double var(--gold);box-shadow:0 0 0 6px #0f1a36,0 0 0 8px var(--gold),0 30px 80px #000}
+#pz h3{margin:0;font:400 30px 'IM Fell English SC',serif;color:var(--red)}
+#pz .x{font-size:19px;margin:6px 0 12px}
+#pz .row{display:flex;align-items:center;gap:10px;margin:6px 0;font-size:19px}
+#pz .row .p{width:240px;font-weight:700}
+#pz select{font:600 18px 'Cormorant Garamond',serif;padding:6px 8px;border:1px solid var(--gold);background:#fbf5e6;border-radius:3px;min-height:40px;flex:1}
+.dial{display:flex;gap:16px;justify-content:center;margin:18px 0}
+.dial div{display:flex;flex-direction:column;align-items:center;gap:4px}
+.dial b{width:70px;height:80px;display:grid;place-items:center;background:#2b1d10;color:#f1dfae;font:400 50px 'IM Fell English SC',serif;border-radius:6px;border:3px solid var(--gold)}
+.dial button{width:70px;height:36px;border:1px solid var(--gold);background:#fbf5e6;border-radius:3px;font-size:20px}
+#pz .msg{min-height:28px;font-style:italic;color:var(--red);font-size:18px;margin-top:6px}
+#pz .bt{display:flex;gap:10px;justify-content:flex-end;margin-top:12px}
+#pz .mapw{position:relative;height:430px;border:2px solid var(--gold);background:#efe3c4}
+#pz .mapw svg{width:100%;height:100%}
+#pz .cnt{font:400 22px 'IM Fell English SC',serif;color:var(--red)}
+/* bivio */
+.fork{display:flex;gap:16px;justify-content:flex-end;margin-top:14px}
+.fork button{width:220px;height:90px;border:2px solid var(--gold);background:#fbf5e6;border-radius:4px;font:400 26px 'IM Fell English SC',serif;display:flex;align-items:center;justify-content:center;gap:12px;box-shadow:0 4px 10px #2b1d1033}
+.fork button:hover{background:#fff;border-color:var(--red);color:var(--red)}
+.fork svg{width:46px;height:30px}
+#toast{position:absolute;left:50%;top:84px;transform:translateX(-50%);z-index:8;background:#fbf5e6;color:var(--ink);border:2px solid var(--gold);padding:9px 20px;border-radius:4px;font:600 19px 'Cormorant Garamond',serif;opacity:0;transition:.3s;pointer-events:none;box-shadow:0 10px 30px #000a}
+#toast.on{opacity:1}
+#toast.bad{border-color:var(--red);color:var(--red)}
+
+/* carrozza animata */
+#gbg .ly.car{animation:none;overflow:hidden;background:#1c2030}
+#gbg .ly.car .cin{position:absolute;inset:-2%;animation:bob .36s ease-in-out infinite alternate}
+#gbg .ly.car img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;object-position:50% 30%}
+#gbg .ly.car .bl{position:absolute;inset:-40px;background-size:cover;background-position:center;filter:blur(18px) brightness(.5)}
+#gbg .ly.car img.f2{animation:gallop .44s steps(1) infinite}
+@keyframes gallop{0%{opacity:0}50%{opacity:1}}
+@keyframes bob{from{transform:translate(0,0)}to{transform:translate(-3px,-4px)}}
+#gbg .ly.car .tint{position:absolute;inset:0;mix-blend-mode:multiply;opacity:.45}
+#gbg .ly.car i{position:absolute;bottom:22%;left:64%;width:90px;height:34px;border-radius:50%;background:radial-gradient(#b08a5c88,#b08a5c00 70%);animation:dust 2.4s linear infinite}
+#gbg .ly.car i:nth-of-type(2){animation-delay:.3s;bottom:16%}#gbg .ly.car i:nth-of-type(3){animation-delay:.6s;bottom:26%}#gbg .ly.car i:nth-of-type(4){animation-delay:.9s;bottom:12%}
+#gbg .ly.car i:nth-of-type(5){animation-delay:1.2s;bottom:20%}#gbg .ly.car i:nth-of-type(6){animation-delay:1.5s;bottom:14%}#gbg .ly.car i:nth-of-type(7){animation-delay:1.8s;bottom:24%}#gbg .ly.car i:nth-of-type(8){animation-delay:2.1s;bottom:18%}
+@keyframes dust{from{transform:translateX(0) scale(.6);opacity:0}15%{opacity:.9}to{transform:translateX(520px) translateY(-30px) scale(2.2);opacity:0}}
+
+.pc.sel{border:3px solid var(--red)!important;box-shadow:0 0 0 2px #f7eed8,0 0 18px #8a1c2466!important}
+.pc.sel::after{content:'▶ scelto';position:absolute;top:4px;left:4px;z-index:1;background:#2b1d10;color:#f1dfae;font:400 11.5px 'IM Fell English SC',serif;padding:1px 6px;border-radius:3px}
+.chosen{width:100%;padding:8px 12px;border:2px solid var(--red);border-radius:3px;background:#fbf5e6;color:var(--red);font:600 16px/1.3 'Cormorant Garamond',serif}
+.chosen span{color:var(--mut);font-weight:500;font-style:italic;font-size:14.5px}
+.pc.sel .you{display:none}

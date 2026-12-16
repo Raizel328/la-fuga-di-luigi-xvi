@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>La fuga di Luigi XVI · Atlante interattivo</title>
+<meta name="claude:search" content="Prototipo giocabile di un gioco narrativo sulla fuga di Luigi XVI (1789–1791) in stile atlante settecentesco: pergamena, cornici dorate, damasco blu. Si sceglie tra storia reale e due storie alternative, si esplorano tappe, luoghi e personaggi, poi si gioca: novella interattiva, escape room a tempo, carrozza ai bivi e dodici finali.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IM+Fell+English+SC&family=IM+Fell+English:ital@0;1&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="stile.css">
+</head>
+<body>
+<div id="wrap"><div id="stage">
+
+<header class="top">
+  <h1>La fuga di Luigi XVI <span>— Atlante interattivo</span></h1>
+  <div class="r"><span class="found" id="found">Finali scoperti: 0 su 12</span>Prototipo — scelta della storia</div>
+</header>
+
+<div class="frame">
+  <div class="sub">
+    <svg width="26" height="26" viewBox="0 0 30 30" fill="none" stroke="#8a1c24" stroke-width="1.8" aria-hidden="true"><circle cx="15" cy="15" r="13"/><path d="M15 6c-3 4-3 7 0 10 3-3 3-6 0-10zM15 16c-4-2-7-1-9 2 3 2 6 2 9-2zm0 0c4-2 7-1 9 2-3 2-6 2-9-2zM15 16v8"/></svg>
+    Prototipo · Schermate — Scelta della storia
+    <span class="sp"></span>
+    <span style="font:italic 500 15px 'Cormorant Garamond',serif;color:#6b5640">Si gioca con uno dei personaggi giocabili della storia scelta</span>
+  </div>
+  <div class="panels">
+    <section class="pan" id="p1" aria-label="Le tappe">
+      <h2 class="ph" id="p1t">Tappa 1</h2>
+      <p class="ps" id="p1s"></p>
+      <div id="map"></div>
+      <div id="tinfo"></div>
+      <div class="chips"><button class="chip ar" id="tprev" aria-label="Tappa precedente">◀</button><span id="tchips" style="display:flex;gap:5px"></span><button class="chip ar" id="tnext" aria-label="Tappa successiva">▶</button></div>
+    </section>
+    <section class="pan" id="p2" aria-label="La scena">
+      <h2 class="ph">La scena · i personaggi</h2>
+      <p class="ps" id="p2s">Scegli un personaggio giocabile e premi «Inizia» · gli altri: solo biografia</p>
+      <div id="grid"></div>
+      <div id="bub" role="status"></div>
+      <div class="cap2"><span>In evidenza: <b id="capT" style="color:#2b1d10"></b></span></div>
+    </section>
+    <section class="pan" id="p3" aria-label="La storia">
+      <h2 class="ph" id="stTitle"></h2>
+      <div id="text" aria-live="polite"></div>
+      <dl class="meta" id="meta"></dl>
+      <div id="card" role="dialog" aria-label="Scheda personaggio">
+        <div class="hd">Scheda personaggio <button class="ib" id="cardX" aria-label="Chiudi la scheda" style="width:40px;height:40px;margin:-8px -10px -8px 0"><svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2 2l12 12M14 2L2 14"/></svg></button></div>
+        <div class="bd"><div class="por" id="por"></div><div><h3 id="cN"></h3><div class="rl" id="cR"></div><span class="ty" id="cY"></span></div></div>
+        <div id="cBody"></div>
+      </div>
+    </section>
+  </div>
+  <div class="lv"><span>Livello 1 — Le tappe</span><span>Livello 2 — La scena</span><span>Livello 3 — La storia e le annotazioni</span></div>
+</div>
+
+<div class="lab"><b>Scegli la tua storia</b><span>Le storie alternative partono da un punto diverso e possono ricongiungersi alla Storia reale.</span></div>
+<div class="choose" id="choose"></div>
+
+<!-- ============ IL GIOCO ============ -->
+<div id="game" aria-live="polite">
+ <div id="scene">
+  <div id="gbg"></div>
+  <div id="hot"></div>
+  <div id="hud">
+    <div><div class="tt" id="hT"></div><div class="dt" id="hD"></div></div>
+    <span class="sp"></span>
+    <span class="pill" id="timer" hidden></span>
+    <button class="xbtn" id="gx">✕ Torna alla scelta</button>
+  </div>
+  <div id="rooms"></div>
+  <div id="fig"><div class="fr"><img id="figi" alt=""></div><div class="nmp" id="fign"></div></div>
+  <div id="box"><div class="scroll"><div class="txt" id="bt"></div><div class="ch" id="bc"></div></div></div>
+  <div id="pz"><div class="c" id="pzc"></div></div>
+  <div id="card2"><div class="c" id="c2"></div></div>
+  <div id="toast" role="status"></div>
+ </div>
+ <aside id="side" aria-label="Mappa del viaggio">
+  <h3 class="sh">Il viaggio</h3>
+  <p class="sd" id="sdate"></p>
+  <div id="smap"></div>
+  <h4 class="sh4">Passo passo</h4>
+  <ol id="steps"></ol>
+  <div id="inv"></div>
+  <div id="spts"></div>
+ </aside>
+</div>
+
+</div></div>
+<script src="immagini.js"></script>
+<script src="testi.js"></script>
+<script src="disegni.js"></script>
+<script src="gioco.js"></script>
+<script src="scelta.js"></script>
+</body>
+</html>
